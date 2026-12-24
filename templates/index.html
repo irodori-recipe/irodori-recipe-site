@@ -1,0 +1,52 @@
+<section class="hero">
+  <h1 class="hero__logo"><img src="{{logoSrc}}" alt="{{siteName}}（{{siteNameEn}}）" width="1200" height="400"></h1>
+  <div class="hero__body note-card">
+    <p class="hero__concept"><span class="tape tape--pk" aria-hidden="true"></span>{{concept}}</p>
+    <ul class="hero__intro">{{{introItems}}}</ul>
+    <img class="hero__mascot" src="{{welcomeSrc}}" alt="いろまるが手をふって「ようこそ」と迎えています" width="338" height="467">
+  </div>
+  <div class="btn-row">
+    <a class="btn btn--booth" href="{{boothUrl}}" target="_blank" rel="noopener">BOOTHで素材を見る<span class="sr-only">（新しいタブで開きます）</span></a>
+    <a class="btn btn--x" href="{{xUrl}}" target="_blank" rel="noopener">Xをフォロー<span class="sr-only">（新しいタブで開きます）</span></a>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="latest-title">
+  <h2 class="section__title" id="latest-title"><span class="section__en">OHAYO VTUBER</span>最新のおはV</h2>
+  <p class="section__lead">「おはようVtuber」素材はXで無料配布しています。見本を押すと詳細ページへ。</p>
+  {{{latestCards}}}
+  <p class="more"><a class="btn btn--sub" href="{{ohayoHref}}">おはVカレンダーを見る</a></p>
+</section>
+{{{shopSection}}}
+<section class="section" aria-labelledby="recette-title">
+  <h2 class="section__title" id="recette-title"><span class="section__en">MODELS</span>{{groupShort}}</h2>
+  <div class="recette-teaser note-card">
+    <a class="recette-teaser__cover" href="{{recetteHref}}"><img src="{{coverSrc}}" alt="{{groupName}}の表紙カード" width="900" height="1200" loading="lazy" decoding="async"></a>
+    <div class="recette-teaser__body">
+      <p class="recette-teaser__name">{{groupName}}<span class="recette-teaser__kana">（{{groupKana}}）</span></p>
+      <p>{{groupDescription}}</p>
+      <ul class="member-chips">{{{memberChips}}}</ul>
+      <p><a class="btn btn--sub" href="{{recetteHref}}">{{groupShort}}の8人を見る</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="report-title">
+  <h2 class="section__title" id="report-title"><span class="section__en">REPORT</span>使用報告タグ</h2>
+  <div class="report note-card">
+    <img class="report__mascot" src="{{thanksSrc}}" alt="いろまるがハートを持って「ありがとう」と伝えています" width="301" height="489" loading="lazy" decoding="async">
+    <div class="report__body">
+      <p>素材を使ってくださったら、Xでこのタグを付けて教えてもらえるとうれしいです。</p>
+      <p class="report__tag"><span class="report__tag-text" id="report-tag">{{reportTag}}</span><button class="copy-btn" type="button" data-copy-target="report-tag" hidden>コピー</button></p>
+      <p class="muted">素材の使い方や規約は<a href="{{guideHref}}">使い方・規約</a>をご覧ください。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="links-title">
+  <h2 class="section__title" id="links-title"><span class="section__en">LINKS</span>彩レシピのお店とお知らせ</h2>
+  <ul class="link-cards">
+    <li><a class="link-card link-card--booth" href="{{boothUrl}}" target="_blank" rel="noopener"><span class="link-card__name">BOOTH</span><span class="link-card__desc">サムネイル素材・返礼品素材の販売</span><span class="sr-only">（新しいタブで開きます）</span></a></li>
+    <li><a class="link-card link-card--x" href="{{xUrl}}" target="_blank" rel="noopener"><span class="link-card__name">X</span><span class="link-card__desc">おはV素材の配布・新作のお知らせ</span><span class="sr-only">（新しいタブで開きます）</span></a></li>
+  </ul>
+</section>

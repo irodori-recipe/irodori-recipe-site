@@ -1,0 +1,14 @@
+<nav class="breadcrumb" aria-label="現在地">
+  <ol>
+    <li><a href="{{calendarHref}}">おはV</a></li>
+    <li><a href="{{monthHref}}">{{monthLabel}}</a></li>
+    <li aria-current="page">{{dayLabel}}</li>
+  </ol>
+</nav>
+{{{multiHeading}}}
+{{{entries}}}
+{{{eventShop}}}<nav class="day-nav" aria-label="前後の日のおはV">
+  {{{prevLink}}}
+  {{{nextLink}}}
+</nav>
+<p class="more"><a class="btn btn--sub" href="{{monthHref}}">{{monthLabel}}のカレンダーへ戻る</a></p>

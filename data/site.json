@@ -1,0 +1,23 @@
+{
+  "name": "彩レシピ",
+  "name_en": "IRODORI RECIPE",
+  "concept": "十人十色のライバーさんに、十人十色の彩りを。",
+  "intro": [
+    "IRIAM・VTuberのライバーさん向けの素材屋さんです。",
+    "サムネイル素材・返礼品素材はBOOTHで販売しています。",
+    "「おはようVtuber」素材はXで無料配布しています。"
+  ],
+  "links": {
+    "booth": "https://irodori-recipe.booth.pm",
+    "x": "https://x.com/Irodori_recipe"
+  },
+  "report_tag": "#彩レシピできあがり",
+  "group": {
+    "name": "Recette∞Colorée",
+    "kana": "ルセットコロレ",
+    "short": "ルセコロ",
+    "cover": "card_00_cover.webp",
+    "description": "彩レシピの素材見本などに登場する、専属モデル8人組です。"
+  },
+  "ai_notice": "彩レシピの素材とモデルイラストは、制作工程の一部に画像生成AIを使用しています。"
+}

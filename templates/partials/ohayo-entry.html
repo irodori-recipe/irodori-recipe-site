@@ -1,0 +1,28 @@
+<article class="ohayo-entry" id="{{anchor}}">
+  <figure class="ohayo-entry__figure">
+    <img src="{{img}}" alt="{{alt}}" width="{{width}}" height="{{height}}" decoding="async">
+  </figure>
+  <div class="ohayo-entry__body note-card">
+    <p class="ohayo-entry__date"><time datetime="{{datetime}}">{{dateLabel}}</time></p>
+    <p class="ohayo-entry__event"><a href="{{eventHref}}">{{event}}</a></p>
+    {{{headingOpen}}}{{title}}{{{headingClose}}}
+    {{{note}}}
+    <dl class="spec">
+      <div class="spec__row"><dt>イベント</dt><dd>{{event}}</dd></div>
+      <div class="spec__row"><dt>テーマ</dt><dd>{{title}}</dd></div>
+      {{{modelRow}}}
+      {{{colorsRow}}}
+      {{{tagsRow}}}
+    </dl>
+    <div class="btn-row btn-row--stack">
+      <a class="btn btn--x" href="{{xPost}}" target="_blank" rel="noopener">Xで素材を受け取る<span class="sr-only">（新しいタブで開きます）</span></a>
+      {{{boothButton}}}
+    </div>
+    <p class="muted ohayo-entry__hint">素材はXのポストから受け取れます。このページに素材ファイルは置いていません。</p>
+  </div>
+  <section class="other-years-box">
+    <h2 class="sub-title">ほかの年の「{{eventName}}」</h2>
+    {{{otherYears}}}
+    <p><a href="{{eventHref}}">「{{eventName}}」のおはVをすべて見る ›</a></p>
+  </section>
+</article>

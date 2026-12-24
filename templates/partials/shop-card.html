@@ -1,0 +1,12 @@
+<li class="shop-card" data-search="{{search}}"{{{filterAttrs}}}>
+  <img class="shop-card__img" src="{{img}}" alt="{{alt}}" width="{{width}}" height="{{height}}" loading="lazy" decoding="async">
+  <div class="shop-card__body">
+    <p class="shop-card__series">{{series}}</p>
+    <h3 class="shop-card__title">{{title}}</h3>
+    {{{note}}}
+  </div>
+  <div class="shop-card__foot">
+    <ul class="shop-labels" aria-label="イベントとアイテム">{{{labels}}}</ul>
+    <a class="btn btn--booth" href="{{booth}}" target="_blank" rel="noopener">BOOTHで見る<span class="sr-only">（{{title}}・新しいタブで開きます）</span></a>
+  </div>
+</li>

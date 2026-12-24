@@ -1,0 +1,254 @@
+{
+  "_note": "商品カタログの絞り込みの選択肢。show=true の項目だけ画面に出す。商品が0件の選択肢は自動で隠す。",
+  "groups": [
+    {
+      "key": "event",
+      "column": "event_slug",
+      "param": "event",
+      "label": "イベント",
+      "show": true,
+      "options": [
+        {
+          "id": "christmas",
+          "label": "クリスマス"
+        },
+        {
+          "id": "new-year",
+          "label": "お正月"
+        },
+        {
+          "id": "valentine",
+          "label": "バレンタイン"
+        },
+        {
+          "id": "halloween",
+          "label": "ハロウィン"
+        },
+        {
+          "id": "birthday",
+          "label": "誕生日"
+        },
+        {
+          "id": "all-year",
+          "label": "通年"
+        }
+      ]
+    },
+    {
+      "key": "item",
+      "column": "items",
+      "param": "item",
+      "label": "アイテム",
+      "show": true,
+      "options": [
+        {
+          "id": "thumbnail",
+          "label": "サムネ背景・フレーム"
+        },
+        {
+          "id": "text",
+          "label": "タイトル文字"
+        },
+        {
+          "id": "tag",
+          "label": "タグ"
+        },
+        {
+          "id": "icon-ring",
+          "label": "アイコンリング"
+        },
+        {
+          "id": "iriam-header",
+          "label": "IRIAMヘッダー"
+        },
+        {
+          "id": "x-header",
+          "label": "Xヘッダー"
+        },
+        {
+          "id": "wallpaper",
+          "label": "スマホ壁紙"
+        },
+        {
+          "id": "cheki",
+          "label": "デジタルチェキ"
+        },
+        {
+          "id": "bromide",
+          "label": "ブロマイド"
+        },
+        {
+          "id": "calendar",
+          "label": "カレンダー"
+        }
+      ]
+    },
+    {
+      "key": "mood",
+      "column": "moods",
+      "param": "mood",
+      "label": "雰囲気",
+      "show": true,
+      "options": [
+        {
+          "id": "kawaii",
+          "label": "かわいい"
+        },
+        {
+          "id": "cool",
+          "label": "かっこいい"
+        },
+        {
+          "id": "kirei",
+          "label": "きれい"
+        },
+        {
+          "id": "wafu",
+          "label": "和風"
+        },
+        {
+          "id": "pop",
+          "label": "ポップ"
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "column": "uses",
+      "param": "use",
+      "label": "配信の用途",
+      "show": false,
+      "options": [
+        {
+          "id": "zatsudan",
+          "label": "雑談"
+        },
+        {
+          "id": "utawaku",
+          "label": "歌枠"
+        },
+        {
+          "id": "sagyou",
+          "label": "作業枠"
+        },
+        {
+          "id": "asakatsu",
+          "label": "朝活"
+        },
+        {
+          "id": "shinya",
+          "label": "深夜枠"
+        },
+        {
+          "id": "radio",
+          "label": "ラジオ"
+        },
+        {
+          "id": "serifu",
+          "label": "セリフ枠"
+        },
+        {
+          "id": "roudoku",
+          "label": "朗読"
+        },
+        {
+          "id": "asmr",
+          "label": "ASMR"
+        },
+        {
+          "id": "neochi",
+          "label": "寝かしつけ・寝落ち"
+        },
+        {
+          "id": "hatsuhaishin",
+          "label": "初配信"
+        },
+        {
+          "id": "panel",
+          "label": "パネル開け"
+        },
+        {
+          "id": "badge",
+          "label": "バッジ集め"
+        },
+        {
+          "id": "taikyu",
+          "label": "入室耐久"
+        },
+        {
+          "id": "gacha",
+          "label": "ガチャ枠"
+        }
+      ]
+    },
+    {
+      "key": "color",
+      "column": "colors",
+      "param": "color",
+      "label": "色",
+      "show": false,
+      "options": [
+        {
+          "id": "RD",
+          "label": "レッド",
+          "hex": "#D95160"
+        },
+        {
+          "id": "PK",
+          "label": "ピンク",
+          "hex": "#EE91BC"
+        },
+        {
+          "id": "OR",
+          "label": "オレンジ",
+          "hex": "#EF9B52"
+        },
+        {
+          "id": "YL",
+          "label": "イエロー",
+          "hex": "#E7C84B"
+        },
+        {
+          "id": "LM",
+          "label": "ライム",
+          "hex": "#A3C65A"
+        },
+        {
+          "id": "GN",
+          "label": "グリーン",
+          "hex": "#54A77F"
+        },
+        {
+          "id": "TQ",
+          "label": "ターコイズ",
+          "hex": "#44B5B4"
+        },
+        {
+          "id": "LB",
+          "label": "ライトブルー",
+          "hex": "#83C5ED"
+        },
+        {
+          "id": "BL",
+          "label": "ブルー",
+          "hex": "#506EBB"
+        },
+        {
+          "id": "PU",
+          "label": "パープル",
+          "hex": "#9B77C8"
+        },
+        {
+          "id": "WH",
+          "label": "ホワイト",
+          "hex": "#EAE7E3"
+        },
+        {
+          "id": "BK",
+          "label": "ブラック",
+          "hex": "#353640"
+        }
+      ]
+    }
+  ]
+}

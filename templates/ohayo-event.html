@@ -1,0 +1,19 @@
+<nav class="breadcrumb" aria-label="現在地">
+  <ol>
+    <li><a href="{{calendarHref}}">おはV</a></li>
+    <li aria-current="page">{{eventName}}</li>
+  </ol>
+</nav>
+<div class="page-head">
+  <p class="page-head__en">EVENT</p>
+  <h1 class="page-title">「{{eventName}}」のおはV</h1>
+  <p class="page-head__lead">同じイベントのおはVを、新しい年から順に並べています（{{count}}件）。</p>
+</div>
+<section class="section" aria-label="「{{eventName}}」のおはV一覧">
+  {{{cards}}}
+</section>
+{{{eventShop}}}<section class="section" aria-labelledby="events-title">
+  <h2 class="section__title" id="events-title">ほかのイベントから探す</h2>
+  {{{eventLinks}}}
+  <p class="more"><a class="btn btn--sub" href="{{calendarHref}}">おはVカレンダーを見る</a></p>
+</section>

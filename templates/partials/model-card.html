@@ -1,0 +1,12 @@
+<li class="model-card" id="{{key}}" style="--c:{{color}}">
+  <a class="model-card__img js-zoom" href="{{img}}" data-caption="No.{{no}} {{name}}">
+    <img src="{{img}}" alt="{{alt}}" width="{{width}}" height="{{height}}" loading="lazy" decoding="async">
+    <span class="zoom-hint" aria-hidden="true">押すと拡大</span>
+  </a>
+  <div class="model-card__body">
+    <p class="model-card__no">No.{{no}}</p>
+    <h3 class="model-card__name"><span class="model-card__dot" aria-hidden="true"></span>{{name}}</h3>
+    <p class="model-card__hitokoto">{{hitokoto}}</p>
+    {{{ohayoLinks}}}
+  </div>
+</li>

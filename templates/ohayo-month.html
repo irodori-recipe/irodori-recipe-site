@@ -1,0 +1,35 @@
+<div class="page-head">
+  <p class="page-head__en">OHAYO VTUBER CALENDAR</p>
+  <h1 class="page-title">{{heading}}</h1>
+  <p class="page-head__lead">「おはようVtuber（おはV）」素材を日付から探せます。見本を押すと詳細ページへ。素材は<a href="{{xUrl}}" target="_blank" rel="noopener">X<span class="sr-only">（新しいタブで開きます）</span></a>で無料配布しています。</p>
+</div>
+
+<section class="calendar note-card" aria-labelledby="cal-title">
+  <div class="cal-nav">
+    {{{prevLink}}}
+    <h2 class="cal-nav__title" id="cal-title">{{monthLabel}}</h2>
+    {{{nextLink}}}
+  </div>
+  <nav class="cal-jump" aria-label="年と月の切り替え">
+    <ul class="chip-row chip-row--years">{{{yearLinks}}}</ul>
+    <ul class="chip-row chip-row--months">{{{monthLinks}}}</ul>
+  </nav>
+  <table class="cal">
+    <caption class="sr-only">{{monthLabel}}のおはVカレンダー</caption>
+    <thead>
+      <tr><th scope="col" class="cal__wd--sun">日</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col" class="cal__wd--sat">土</th></tr>
+    </thead>
+    <tbody>{{{weeks}}}</tbody>
+  </table>
+</section>
+
+<section class="section" aria-labelledby="month-list-title">
+  <h2 class="section__title" id="month-list-title">{{monthLabel}}のおはV<span class="section__count">{{count}}件</span></h2>
+  {{{cards}}}
+</section>
+
+<section class="section" aria-labelledby="events-title">
+  <h2 class="section__title" id="events-title">イベントから探す</h2>
+  {{{eventLinks}}}
+  <img class="deco-mascot" src="{{thinkingSrc}}" alt="" width="313" height="497" loading="lazy" decoding="async">
+</section>

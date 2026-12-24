@@ -1,0 +1,29 @@
+<div class="page-head">
+  <p class="page-head__en">SHOP CATALOG</p>
+  <h1 class="page-title">素材を探す</h1>
+  <p class="page-head__lead">BOOTHで販売している素材のカタログです。くわしい内容の確認とご購入は、各商品のBOOTHページでお願いします。</p>
+</div>
+
+<form class="shop-tools note-card" role="search" aria-label="商品の検索と絞り込み" hidden>
+  <label class="shop-search__label" for="shop-q">言葉で探す</label>
+  <input class="shop-search" id="shop-q" type="search" placeholder="例：クリスマス 雑談" autocomplete="off" enterkeyhint="search">
+  {{{filters}}}
+</form>
+
+<section class="shop-results" aria-labelledby="shop-results-title">
+  <h2 class="sr-only" id="shop-results-title">商品一覧</h2>
+  <div class="shop-status">
+    <p class="shop-count" role="status" tabindex="-1">{{total}}件</p>
+    <button class="shop-clear" type="button" data-shop-clear hidden>絞り込みをすべて外す</button>
+  </div>
+  {{{ohayoLinks}}}
+  {{{cards}}}
+  <div class="shop-empty note-card" hidden>
+    <img class="shop-empty__mascot" src="{{thinkingSrc}}" alt="" width="313" height="497" loading="lazy" decoding="async">
+    <p>条件に合う商品が見つかりませんでした。「絞り込みをすべて外す」を押すか、BOOTHのショップをのぞいてみてください。</p>
+    <div class="btn-row">
+      <button class="btn btn--sub" type="button" data-shop-clear>絞り込みをすべて外す</button>
+      <a class="btn btn--booth" href="{{boothUrl}}" target="_blank" rel="noopener">BOOTHショップを見る<span class="sr-only">（新しいタブで開きます）</span></a>
+    </div>
+  </div>
+</section>
