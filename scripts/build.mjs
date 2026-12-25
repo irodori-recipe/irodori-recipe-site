@@ -436,11 +436,17 @@ function eventShopSection(slug, eventName, showName) {
 
 const cardList = (list) => (list.length ? `<ul class="card-list">${list.map(ohayoCard).join('')}</ul>` : '');
 
+// お問い合わせフォーム（data/site.json の links.contact_form）。空のあいだはページもリンクも出さない
+const FORM = process.env.CONTACT_FORM || site.links.contact_form || '';
+if (FORM && !/^https:\/\/(forms\.gle|docs\.google\.com\/forms)\//.test(FORM)) fail([`data/site.json の contact_form がGoogleフォームのURLではありません: "${FORM}"`]);
+const extLink = (cls, url, label) => `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${label}<span class="sr-only">（新しいタブで開きます）</span></a>`;
+
 function navItems(current) {
   const items = [
     ['top', '/', 'トップ'],
     ['ohayo', '/ohayo/', 'おはV'],
     ['shop', '/shop/', '素材を探す'],
+    ['sodamas', '/sodamas/', 'アプリ'],
     ['recette', '/recette-coloree/', 'ルセコロ'],
     ['guide', '/guide/', '使い方・規約'],
   ];
@@ -482,6 +488,7 @@ async function writePage(sitePath, { section, title, description, content, ogp =
     xUrl: site.links.x,
     boothUrl: site.links.booth,
     aiNotice: site.ai_notice,
+    contactItem: FORM ? `<li><a href="${href('/contact/')}">お問い合わせ</a></li>` : '',
   });
   const file = sitePath === '/404.html' ? path.join(OUT, '404.html') : path.join(OUT, sitePath, 'index.html');
   await fs.mkdir(path.dirname(file), { recursive: true });
@@ -528,6 +535,7 @@ await writePage('/', {
     memberChips: models.map((m) => `<li>${modelChip(m.name)}</li>`).join(''),
     recetteHref: href('/recette-coloree/'),
     reportTag: site.report_tag,
+    base: BASE,
     guideHref: href('/guide/'),
     boothUrl: site.links.booth,
     xUrl: site.links.x,
@@ -851,8 +859,35 @@ await writePage('/guide/', {
     boothUrl: site.links.booth,
     aiNotice: site.ai_notice,
     readSrc: href('/assets/brand/iromaru_9_read_note.webp'),
+    contactText: FORM ? 'ご質問・ご相談・不具合のお知らせは、お問い合わせフォームからお送りください。' : 'ご質問・ご相談は、XのDM（ダイレクトメッセージ）でお送りください。',
+    contactBtn: FORM ? `<a class="btn btn--sub" href="${href('/contact/')}">お問い合わせのページへ</a>` : extLink('btn btn--x', site.links.x, 'XでDMを送る'),
   }),
 });
+
+// ---------------------------------------------------------------------------
+// アプリの紹介・お問い合わせ
+// ---------------------------------------------------------------------------
+await writePage('/sodamas/', {
+  section: 'sodamas',
+  title: 'そだててマスコット！',
+  description: '配信するたびに相棒が育つ、IRIAMライバーさん向けの無料アプリ。配信の準備、サムネや返礼品の画像づくり、ふりかえりをお手伝いします。',
+  ogp: { path: '/assets/sodamas/og_sodamas.png', alt: '配信のおしごとサポートアプリ「そだててマスコット！」', card: 'summary_large_image' },
+  content: render('sodamas.html', {
+    appUrl: site.links.app,
+    guideUrl: site.links.app + 'guide/',
+    privacyUrl: site.links.app + 'privacy/',
+    shopHref: href('/shop/'),
+    img: href('/assets/sodamas'),
+    contactLine: FORM ? `  <p>不具合やご要望は、<a href="${href('/contact/')}">お問い合わせ</a>から送れます。</p>` : '',
+  }),
+});
+if (FORM)
+  await writePage('/contact/', {
+    section: 'contact',
+    title: 'お問い合わせ',
+    description: '彩レシピの素材、アプリ「そだててマスコット！」、ホームページについてのお問い合わせページです。',
+    content: render('contact.html', { formUrl: FORM, guideUrl: site.links.app + 'guide/', mascotSrc: href('/assets/brand/iromaru_9_read_note.webp') }),
+  });
 
 // ---------------------------------------------------------------------------
 // 404

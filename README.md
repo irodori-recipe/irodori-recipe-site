@@ -128,6 +128,8 @@ Actions が赤い × になったら、`data/shop.csv 9行目: …` のように
 - **ルセコロ**：`data/models.csv`（カード画像は `assets/recette-coloree/`）
 - **サイト名・紹介文・リンク・使用報告タグ・生成AIの一文**：`data/site.json`
 - **使い方・規約の文章**：`templates/guide.html`
+- **アプリの紹介ページ**（`/sodamas/`）：`templates/sodamas.html`（画面の画像は `assets/sodamas/`）
+- **お問い合わせページ**（`/contact/`）：`templates/contact.html`。`data/site.json` の `contact_form` にGoogleフォームのURLを入れると、ページとリンクが出ます。空なら、これまでどおりXのDMを案内します
 
 ## 公開先URLを変えるとき（独自ドメインなど）
 
