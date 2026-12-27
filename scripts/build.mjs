@@ -870,7 +870,7 @@ await writePage('/guide/', {
 await writePage('/sodamas/', {
   section: 'sodamas',
   title: 'そだててマスコット！',
-  description: '配信するたびに相棒が育つ、IRIAMライバーさん向けの無料アプリ。配信の準備、サムネや返礼品の画像づくり、ふりかえりをお手伝いします。',
+  description: '配信するたびに相棒が育つ、ライバーさん向けの無料アプリ。配信の準備、サムネや返礼品の画像づくり、ふりかえりをお手伝いします。',
   ogp: { path: '/assets/sodamas/og_sodamas.png', alt: '配信のおしごとサポートアプリ「そだててマスコット！」', card: 'summary_large_image' },
   content: render('sodamas.html', {
     appUrl: site.links.app,
