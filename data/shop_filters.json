@@ -80,6 +80,14 @@
         {
           "id": "calendar",
           "label": "カレンダー"
+        },
+        {
+          "id": "template",
+          "label": "お知らせテンプレ"
+        },
+        {
+          "id": "sticker",
+          "label": "ステッカー"
         }
       ]
     },
