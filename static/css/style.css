@@ -372,6 +372,9 @@ button.btn { font: inherit; font-weight: 700; line-height: 1.4; cursor: pointer;
 .shop-card__series { font-size: .78rem; color: var(--ink-soft); margin: 0 0 2px; }
 .shop-card__title { font-size: 1rem; line-height: 1.45; margin-bottom: 4px; }
 .shop-card__note { font-size: .84rem; line-height: 1.6; margin: 0; }
+.shop-card__bonus { margin: 6px 0 0; }
+.shop-card__bonus a { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; padding: 2px 12px; border-radius: 999px; border: 2px solid rgba(232, 128, 160, .6); background: rgba(246, 170, 195, .22); color: inherit; font-size: .76rem; font-weight: 700; text-decoration: none; }
+.shop-card__bonus a::before { content: "🎁"; }
 .shop-card__foot { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 10px; }
 .shop-labels { list-style: none; display: flex; flex-wrap: wrap; gap: 5px; }
 .shop-label { font-size: .76rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; background: rgba(163, 198, 90, .28); }

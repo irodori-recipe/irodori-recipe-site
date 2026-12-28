@@ -270,7 +270,7 @@ try {
 } catch (e) {
   fail([...errors, `data/shop_filters.json を読めません: ${e.message}`]);
 }
-const SHOP_COLS = ['id', 'title', 'series', 'event_slug', 'items', 'uses', 'colors', 'moods', 'image', 'booth', 'tags', 'note'];
+const SHOP_COLS = ['id', 'title', 'series', 'event_slug', 'items', 'uses', 'colors', 'moods', 'image', 'booth', 'tags', 'note', 'sodamas'];
 const SHOP_REQUIRED = ['id', 'title', 'series', 'event_slug', 'items', 'colors', 'moods', 'image', 'booth'];
 const SHOP_CLASS_COLS = ['event_slug', 'items', 'uses', 'colors', 'moods'];
 const seenParams = new Set(['q']); // q は検索の言葉に使う
@@ -323,6 +323,7 @@ for (const { line, extra, data } of shopCsv.rows) {
     }
     if (data.id && data.image !== `${data.id}.webp`) warnings.push(`${where}: image のファイル名が「id.webp」（${data.id}.webp）と違います`);
   }
+  if (data.sodamas && data.sodamas !== '1') errors.push(`${where}: sodamas は、特典つきなら 1、ないなら空にしてください`);
   const classes = {}; // グループの key → id の一覧
   for (const g of filterGroups) {
     // event_slug は1商品に1つ
@@ -404,7 +405,8 @@ function shopCard(x) {
     return classLabels(x, g).map((l) => `<li class="shop-label shop-label--${g.key}">${esc(l)}</li>`);
   });
   // 検索の対象：商品名・シリーズ・ひとこと・tags と、全グループの表示名
-  const search = [x.title, x.series, x.note, ...splitMulti(x.tags), ...filterGroups.flatMap((g) => classLabels(x, g))].filter(Boolean).join(' / ');
+  const bonus = x.sodamas === '1' ? 'そだマス特典つき' : '';
+  const search = [x.title, x.series, x.note, bonus, ...splitMulti(x.tags), ...filterGroups.flatMap((g) => classLabels(x, g))].filter(Boolean).join(' / ');
   return render('partials/shop-card.html', {
     filterAttrs: filterGroups.map((g) => ` data-f-${g.key}="${esc(x.classes[g.key].join(' '))}"`).join(''),
     search,
@@ -416,6 +418,7 @@ function shopCard(x) {
     title: x.title,
     note: x.note ? `<p class="shop-card__note">${esc(x.note)}</p>` : '',
     labels: labels.join(''),
+    bonus: bonus ? `<p class="shop-card__bonus"><a href="${href('/sodamas/')}">${bonus}<span class="sr-only">（${esc(x.title)}・アプリの紹介ページへ）</span></a></p>` : '',
     booth: x.booth,
   });
 }

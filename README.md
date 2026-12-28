@@ -86,7 +86,7 @@ Actions が赤い × になったら、台帳か画像に問題があります�
 `data/shop.csv` の**いちばん最後に1行**足します（下にあるほど「新しい商品」として先に表示されます）。
 
 ```csv
-TH-C023_C,商品名,シリーズ名,christmas,thumbnail・text・tag,zatsudan,RD・GN,kawaii,TH-C023_C.webp,https://irodori-recipe.booth.pm/items/0000000,背景・フレーム,ひとこと
+TH-C023_C,商品名,シリーズ名,christmas,thumbnail・text・tag,zatsudan,RD・GN,kawaii,TH-C023_C.webp,https://irodori-recipe.booth.pm/items/0000000,背景・フレーム,ひとこと,1
 ```
 
 | 列 | 入れるもの | 必須 |
@@ -103,6 +103,7 @@ TH-C023_C,商品名,シリーズ名,christmas,thumbnail・text・tag,zatsudan,RD
 | booth | BOOTH の商品URL | ○ |
 | tags | 検索用の言葉（自由に書いてOK。画面には出ません） | |
 | note | ひとこと | |
+| sodamas | アプリ「そだててマスコット！」の特典が入っている商品は `1`（「そだマス特典つき」のマークが出ます）。ないときは空 | |
 
 - 複数入れるときは `・` で区切ります。空の列も `,` は省略しないでください。
 - `event_slug`・`items`・`uses`・`colors`・`moods` に使えるのは、`data/shop_filters.json` にある `id` だけです。
