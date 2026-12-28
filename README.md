@@ -27,7 +27,7 @@
 `data/ohayo.csv` を開き（GitHub なら鉛筆マークで編集）、**いちばん最後に1行**足します。
 
 ```csv
-2026-12-25,XMAS,クリスマス,christmas,タイトル,苺乃める,3,20261225_XMAS.webp,https://x.com/irodori_recipe/status/0000000000,,,クリスマス・ケーキ,ひとこと
+2026-12-25,XMAS,クリスマス,christmas,タイトル,苺森める,3,20261225_XMAS.webp,https://x.com/irodori_recipe/status/0000000000,,,クリスマス・ケーキ,ひとこと
 ```
 
 | 列 | 入れるもの | 必須 |
