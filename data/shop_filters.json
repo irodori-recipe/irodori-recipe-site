@@ -92,6 +92,10 @@
         {
           "id": "room",
           "label": "お部屋セット"
+        },
+        {
+          "id": "mini-character",
+          "label": "ミニキャラ"
         }
       ]
     },
