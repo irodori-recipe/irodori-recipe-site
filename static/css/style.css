@@ -176,6 +176,7 @@ ul, ol { margin: 0; padding: 0; }
   box-shadow: var(--shadow); text-decoration: none; border-left: 10px solid var(--rd);
 }
 .link-card--x { border-left-color: var(--bk); }
+.link-card--note { border-left-color: #41c9b4; }
 .link-card__name { font-weight: 700; font-size: 1.15rem; }
 .link-card__name::after { content: " ↗"; font-size: .8em; }
 .link-card__desc { font-size: .88rem; color: var(--ink-soft); }
@@ -419,7 +420,7 @@ button.btn { font: inherit; font-weight: 700; line-height: 1.4; cursor: pointer;
   .model-list { grid-template-columns: repeat(2, 1fr); }
   .shop-list { grid-template-columns: repeat(2, 1fr); }
   .shop-card { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; align-content: stretch; }
-  .link-cards { grid-template-columns: repeat(2, 1fr); }
+  .link-cards { grid-template-columns: repeat(3, 1fr); }
   .app-list { grid-template-columns: repeat(3, 1fr); }
   .recette-teaser, .recette-intro { grid-template-columns: 240px 1fr; align-items: center; }
   .recette-teaser__cover, .recette-intro__cover { margin: 0; }

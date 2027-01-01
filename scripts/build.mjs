@@ -187,7 +187,7 @@ try {
 for (const k of ['name', 'name_en', 'concept', 'intro', 'links', 'report_tag', 'group', 'ai_notice']) {
   if (site[k] === undefined || site[k] === '') errors.push(`data/site.json: 「${k}」がありません`);
 }
-for (const k of ['booth', 'x']) {
+for (const k of ['booth', 'x', 'note']) {
   if (!site.links || !isHttpsUrl(site.links[k] || '')) errors.push(`data/site.json: links.${k} が https:// から始まるURLではありません`);
 }
 for (const k of ['name', 'kana', 'short', 'cover', 'description']) {
@@ -542,6 +542,7 @@ await writePage('/', {
     guideHref: href('/guide/'),
     boothUrl: site.links.booth,
     xUrl: site.links.x,
+    noteUrl: site.links.note,
   }),
 });
 
